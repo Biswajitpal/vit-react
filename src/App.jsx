@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import Header from './component/layout/header';
-import Body from './component/layout/body';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Home from './component/home';
 import Cart from './component/cart'; // Assuming this is your cart page component
