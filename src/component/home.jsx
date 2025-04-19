@@ -1,0 +1,22 @@
+import React from 'react'
+import { CartState } from '../context/context'
+import SingleProduct from './single-product';
+import '../css/home.css';
+import Filter from './layout/filter';
+
+const Home = () => {
+
+  const {state: {products}} = CartState();
+  return (
+    <div className='home'>
+      <Filter />
+      <div>
+        {products.map((product)=>{
+          return(<SingleProduct product={product} key={product.id} />)
+        })}
+      </div>
+    </div>
+  )
+}
+
+export default Home
