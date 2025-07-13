@@ -10,7 +10,7 @@ const Home = () => {
   return (
     <div className='home'>
       <Filter />
-      <div>
+      <div className='productContainer'>
         {products.map((product)=>{
           return(<SingleProduct product={product} key={product.id} />)
         })}

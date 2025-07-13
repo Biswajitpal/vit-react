@@ -3,7 +3,7 @@ import { faker } from '@faker-js/faker';
 import { cartReducer } from './reducers';
 
 const Cart = createContext();
-
+faker.seed(99)
 const Context = ({children}) => {
     const products = Array.from({ length: 20 }, (_, index) => ({
         id: index,

@@ -1,7 +1,12 @@
-import React from 'react'
+import {React, useState} from 'react'
 import { Button, Form, Stack } from 'react-bootstrap'
+import Rating from '../rating'
 
 const Filter = () => {
+  const [rate, setRate] = useState(2)
+  const handelRating = (value)=>{
+    setRate(value)
+  }
   return (
     <div className='filters'>
       <span className='title'>Filter Products</span>
@@ -40,6 +45,10 @@ const Filter = () => {
           type="checkbox"
           id={`inline-4`}
         />
+      </span>
+      <span>
+        <label style={{paddingRight: 10}}>Rating: </label>
+        <Rating rating={rate} handelRating={handelRating} style={{cursor: "pointer"}} />
       </span>
       <Button variant='light'> clear Filters</Button>
     </div>
